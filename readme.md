@@ -27,4 +27,4 @@ Fake news detection is critical for ensuring the integrity of information shared
 
 **Parth Udawant**  
 📫 [Instagram](https://instagram.com/theidealcoder)  
-💼 [GitHub](https://github.com/parthudawant)
+💼 [GitHub](https://github.com/Parth-Udawant)
